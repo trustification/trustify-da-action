@@ -18,7 +18,7 @@ Automatically create PRs to fix vulnerable dependencies:
 
 ```yaml
 - name: Remediate Vulnerabilities
-  uses: trustification/trustify-da-action@v1
+  uses: trustification/trustify-da-action@v0.1.0
   with:
     mode: remediate
     backend-url: https://trustify.example.com
@@ -35,7 +35,7 @@ Analyze dependencies, report findings, and optionally fail the build:
 
 ```yaml
 - name: Check Dependencies
-  uses: trustification/trustify-da-action@v1
+  uses: trustification/trustify-da-action@v0.1.0
   with:
     mode: check
     backend-url: https://trustify.example.com
@@ -52,7 +52,7 @@ Generate a CycloneDX SBOM from discovered manifests:
 ```yaml
 - name: Generate SBOM
   id: sbom
-  uses: trustification/trustify-da-action@v1
+  uses: trustification/trustify-da-action@v0.1.0
   with:
     mode: sbom
 
