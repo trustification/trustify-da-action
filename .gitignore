@@ -29,3 +29,5 @@ yarn-error.log*
 # Temporary files
 *.tmp
 .cache/
+
+test/fixtures/gradle/.gradle

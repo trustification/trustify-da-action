@@ -1,0 +1,10 @@
+# Gradle version catalog with formatting for integration tests
+[versions]
+# pinned: bump when Text4Shell (CVE-2022-42889) fix is confirmed
+commons-text = "1.9"
+
+jackson-databind = "2.14.0"
+
+[libraries]
+commons-text = { module = "org.apache.commons:commons-text", version.ref = "commons-text" }
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson-databind" }

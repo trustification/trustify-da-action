@@ -1,0 +1,8 @@
+# Gradle version catalog with up-to-date deps — expected to yield no remediations
+[versions]
+commons-text = "1.12.0"
+jackson-databind = "2.18.0"
+
+[libraries]
+commons-text = { module = "org.apache.commons:commons-text", version.ref = "commons-text" }
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson-databind" }
